@@ -1560,6 +1560,15 @@
         "version-c86322d40581",
         "supplemental-2120ae27bf26"
       ],
+      "selected": false
+    },
+    {
+      "id": "audio-68cfc7588b100c47eed36920362d20be4e899ad9a13f46428aedcf830aa05fd0",
+      "pcm_sha256": "68cfc7588b100c47eed36920362d20be4e899ad9a13f46428aedcf830aa05fd0",
+      "category": "outfit",
+      "route_ids": [
+        "supplemental-519568b21c39"
+      ],
       "selected": true
     },
     {
@@ -2035,6 +2044,15 @@
         "supplemental-d39bfc798def",
         "supplemental-b342dda3a964"
       ],
+      "selected": false
+    },
+    {
+      "id": "audio-474b674cc9eceb44d4fea4b9bf9f90dc9bbd6574467a38c01be18c171d3d3f75",
+      "pcm_sha256": "474b674cc9eceb44d4fea4b9bf9f90dc9bbd6574467a38c01be18c171d3d3f75",
+      "category": "outfit",
+      "route_ids": [
+        "supplemental-b688fc51abbf"
+      ],
       "selected": true
     },
     {
@@ -2045,6 +2063,15 @@
         "supplemental-25ffaca3d84d",
         "version-9706a7814780",
         "supplemental-480252bf773f"
+      ],
+      "selected": false
+    },
+    {
+      "id": "audio-6ae5958e05dac320b268dfa48645c604667a24dc03f7ae44dd0da2a638c01816",
+      "pcm_sha256": "6ae5958e05dac320b268dfa48645c604667a24dc03f7ae44dd0da2a638c01816",
+      "category": "outfit",
+      "route_ids": [
+        "supplemental-25ffaca3d84d"
       ],
       "selected": true
     },
@@ -4418,6 +4445,15 @@
         "version-a833da0e9106",
         "supplemental-c0274b5981b4"
       ],
+      "selected": false
+    },
+    {
+      "id": "audio-96f3b895bcee19e39eee1aa64d2cd14564b5d6eef6b60d1d9bff1136b90c437f",
+      "pcm_sha256": "96f3b895bcee19e39eee1aa64d2cd14564b5d6eef6b60d1d9bff1136b90c437f",
+      "category": "story",
+      "route_ids": [
+        "version-a833da0e9106"
+      ],
       "selected": true
     },
     {
@@ -5380,6 +5416,42 @@
       "category": "system",
       "route_ids": [
         "supplemental-e9ccb54f0c18"
+      ],
+      "selected": true
+    },
+    {
+      "id": "audio-fae2643e8bbe7e6a8540e7f5210e300d7a64a780aec3b50ea2b1e4ffc7fc49fd",
+      "pcm_sha256": "fae2643e8bbe7e6a8540e7f5210e300d7a64a780aec3b50ea2b1e4ffc7fc49fd",
+      "category": "outfit",
+      "route_ids": [
+        "supplemental-fee2b73c4276"
+      ],
+      "selected": true
+    },
+    {
+      "id": "audio-ada5895cacfae0b2782adcd74c310f2edc8b5f7e4f021c38ea0c676613e37ea9",
+      "pcm_sha256": "ada5895cacfae0b2782adcd74c310f2edc8b5f7e4f021c38ea0c676613e37ea9",
+      "category": "outfit",
+      "route_ids": [
+        "supplemental-bdfb3700a8cf"
+      ],
+      "selected": true
+    },
+    {
+      "id": "audio-a52a6c149284e123839b6ec07d8cb3bb187dbf9d10d867c42611d8167d36c0ca",
+      "pcm_sha256": "a52a6c149284e123839b6ec07d8cb3bb187dbf9d10d867c42611d8167d36c0ca",
+      "category": "outfit",
+      "route_ids": [
+        "supplemental-438982aedda5"
+      ],
+      "selected": true
+    },
+    {
+      "id": "audio-e02d8d33860656d211763b09b3c9debea6ce53329327ecf35b5c6114c234ee00",
+      "pcm_sha256": "e02d8d33860656d211763b09b3c9debea6ce53329327ecf35b5c6114c234ee00",
+      "category": "outfit",
+      "route_ids": [
+        "supplemental-138504e1eb1e"
       ],
       "selected": true
     }

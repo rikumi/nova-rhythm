@@ -2,6 +2,615 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": 214071,
+      "code": "4071",
+      "name": "欢迎回家",
+      "storyTitle": "欢迎回家",
+      "story": "“我回来了哦。”\n这句话，已经重复过多少遍了呢？\n过去，枫独自一人生活在菲莱灰城区的那间破旧阁楼中。\n虽然这间阁楼不大，但也是她靠着做零工亲手攒下来的。\n对于一个出身底层，无依无靠的半大孩子而言，已经非常了不起了。\n\n正如刚刚提到的那样。\n那时，每当忙完一天的工作，推开阁楼的门，她总会说上一句“我回来了”。\n即便明明知道没有人会回应，她依旧坚持着这样做。\n因为那是印象中有人回家时必要的问候。\n当然，偶尔她也会像是在试探般地，自己补上一句“欢迎回家”。\n但在那之后，回应自己的依旧是沉默。\n她的心被困在了这里。\n\n这样的日子一直持续到了那一天。\n那一天，她接纳了无家可归的小禾。\n那是一个无论是外貌还是性格都与自己截然不同的孩子。\n但是，自己从那天起便成为了她的姐姐。\n至少那个女孩是这么称呼她的。\n真正的“姐姐”究竟是什么样子，枫其实也不太清楚。\n在此之前，一直以来她都是独自一人。\n但是她知道，自从她答应收留小禾的那一刻开始。\n她就成为了某人可以依赖的对象。\n\n“最近枫脸上的笑容好像变多了呢。”\n一起在餐厅做兼职的同事感叹道。\n\n“哎，真的吗？”\n对于自己的变化，枫一开始也感到了一丝意外。\n不过仔细一想，大概是因为小禾的到来吧。\n\n“我回来了。”\n下班后，如同往常一样，枫推开了房门。\n\n“欢迎回家，姐姐。”\n只是这一次，回应枫的既不是沉默也不是自言自语。\n一只小小身影从娃娃堆钻出向她跑来，一头栽进了她怀里。\n\n那一瞬间。\n被困在这间阁楼里的心总算是找到了出口。\n\n……后来，狭窄的阁楼变成了宽敞的协会之家。\n而家里说着“欢迎回来”的声音，也渐渐多了起来。\n只是现在，更多时候是枫站在门口，对归来的大家说\"欢迎回来\"。\n先是既聪明又努力的夏花最早拿到了旅人资格证，并很快就成为了明星旅人；\n而后是小禾，她也靠着自己的努力追上了夏花；\n近来，就连最后加入的冬香也从说话都怯生生的孩子，开始慢慢变得成熟起来。\n这本该是件值得高兴的事。可不知为什么，她的心里还是空了一小块。\n和小时候的那种寂寞不一样——\n看着妹妹们一个个走远，自己却还在原地踏步。\n\n于是，她决定出去散散心。\n不是在生谁的气，也不是想证明什么。\n她只是想让自己重新忙碌起来，好没空去理会那些想不通的事……\n可是在甜酿村的这几天，她依旧会在某些时候想起家里。\n\n路过花田，她会想到，要是能带大家来看看就好了。\n提到短信，她会想到，要不要给大家报个平安。\n只是每次拿起手机，又不知道该说些什么。\n……\n\n直到短暂的旅行结束。\n推开大门的前一秒，她才意识到。\n一路上自己挂念着的，仅仅只是那一句再熟悉不过的——\n\n\"欢迎回家。\"",
+      "literary": "推开协会之家大门的前一秒，\n枫才意识到，自己一路上念着的，\n原来只是那句再熟悉不过的——\n\"欢迎回家。\"",
+      "description": "Item.214071.2",
+      "characters": [
+        "枫",
+        "夏花",
+        "冬香",
+        "小禾"
+      ],
+      "element": 2,
+      "rarity": 5,
+      "tags": [
+        "攻击",
+        "技能",
+        "普攻"
+      ],
+      "cover": "/art/4071/cover.webp",
+      "thumbnail": "/art/4071/thumb.webp",
+      "staticImage": "https://raw.githubusercontent.com/rikumi/nova-rhythm/site-assets/artwork/4071.png",
+      "card": {
+        "mask_size": 712.0,
+        "layers": [
+          {
+            "name": "4071_bg",
+            "path": "/art/4071/4071_bg.webp",
+            "x": 43.736,
+            "y": 6.5161,
+            "width": 1387.8724,
+            "height": 958.2284,
+            "native_z": 3500.0,
+            "projection_factor": 0.210878,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_0",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4071_actor2",
+            "path": "/art/4071/4071_actor2.webp",
+            "x": 73.53,
+            "y": -110.6083,
+            "width": 385.1663,
+            "height": 534.7993,
+            "native_z": 1900.0,
+            "projection_factor": 0.329879,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4071_light",
+            "path": "/art/4071/4071_light.webp",
+            "x": 2.345,
+            "y": 359.0676,
+            "width": 1194.2231,
+            "height": 800.8137,
+            "native_z": 700.0,
+            "projection_factor": 0.571946,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 0.686274528503418,
+            "is_title": false,
+            "blend_mode": "additive",
+            "blend_source": "UnityEngine.UI.Extensions.UIAdditiveEffect"
+          },
+          {
+            "name": "4071_bucket",
+            "path": "/art/4071/4071_bucket.webp",
+            "x": 367.1854,
+            "y": -102.1209,
+            "width": 211.4378,
+            "height": 151.4352,
+            "native_z": 2600.0,
+            "projection_factor": 0.264562,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4071_actor1",
+            "path": "/art/4071/4071_actor1.webp",
+            "x": -113.0406,
+            "y": -108.9327,
+            "width": 728.7957,
+            "height": 608.5159,
+            "native_z": 1000.0,
+            "projection_factor": 0.483286,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4071_plaid",
+            "path": "/art/4071/4071_plaid.webp",
+            "x": -273.6899,
+            "y": 269.389,
+            "width": 276.4268,
+            "height": 325.6909,
+            "native_z": 500.0,
+            "projection_factor": 0.651643,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4071_deco",
+            "path": "/art/4071/4071_deco.webp",
+            "x": 291.5878,
+            "y": -302.0469,
+            "width": 100.5767,
+            "height": 91.7023,
+            "native_z": -50.0,
+            "projection_factor": 1.056478,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_title",
+            "opacity": 1.0,
+            "is_title": true
+          },
+          {
+            "name": "4071_title",
+            "path": "/art/4071/4071_title.webp",
+            "x": 114.6068,
+            "y": 237.0999,
+            "width": 394.5729,
+            "height": 193.0889,
+            "native_z": -200.0,
+            "projection_factor": 1.271995,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_title",
+            "opacity": 1.0,
+            "is_title": true
+          },
+          {
+            "name": "4071_sub",
+            "path": "/art/4071/4071_sub.webp",
+            "x": 51.283,
+            "y": 302.4354,
+            "width": 270.7474,
+            "height": 98.9829,
+            "native_z": -100.0,
+            "projection_factor": 1.119716,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_title",
+            "opacity": 1.0,
+            "is_title": true
+          }
+        ],
+        "motion": {
+          "rotation_x": 5.0,
+          "rotation_y": -10.0
+        },
+        "camera": {
+          "reference_resolution": [
+            1080.0,
+            1080.0
+          ],
+          "vertical_fov": 60.0,
+          "focal_length": 935.3074360871938,
+          "plane_distance": 100.0,
+          "source_sha256": "7f21bc58b59d9ec0a13e13ab25580e024c6a957815e9ee4cb484ddf7d05b3ab9"
+        }
+      },
+      "activity": {
+        "date": "2026-12-04T12:00:00+08:00",
+        "name": "百花缭乱，甜酿飘香",
+        "id": 10114,
+        "basis": "ActivityGroup.RewardsShow"
+      },
+      "music": [
+        {
+          "id": "audio-fae2643e8bbe7e6a8540e7f5210e300d7a64a780aec3b50ea2b1e4ffc7fc49fd",
+          "title": "核心旋律",
+          "path": "/audio/audio-fae2643e8bbe7e6a8540e7f5210e300d7a64a780aec3b50ea2b1e4ffc7fc49fd.opus",
+          "sample_rate": 48000,
+          "channels": 2,
+          "number_of_samples": 4697475,
+          "duration_seconds": 97.8640625,
+          "loop": {
+            "start": 0,
+            "end": 4697475
+          }
+        },
+        {
+          "id": "audio-a52a6c149284e123839b6ec07d8cb3bb187dbf9d10d867c42611d8167d36c0ca",
+          "title": "凯旋旋律",
+          "path": "/audio/audio-a52a6c149284e123839b6ec07d8cb3bb187dbf9d10d867c42611d8167d36c0ca.opus",
+          "sample_rate": 48000,
+          "channels": 2,
+          "number_of_samples": 894758,
+          "duration_seconds": 18.640791666666665,
+          "loop": {
+            "start": 0,
+            "end": 894758
+          }
+        }
+      ],
+      "fullCover": "/art/4071/full.webp"
+    },
+    {
+      "id": 214070,
+      "code": "4070",
+      "name": "乐在其中",
+      "storyTitle": "乐在其中",
+      "story": "黄昏渐渐浸染天空，结束了一日的兼职，差不多也到该乘车回家的时候了。\n而从商店到车站，总会经过那栋有些破旧的老楼。\n泛白的墙砖前，红色的枫叶格外醒目。\n只是顶楼的阁楼窗已经很久没有打理过了，早已蒙上了一层薄薄的灰。\n但那里也曾热闹过，曾是女孩们的家。\n作为女孩们的姐姐，枫也曾为了支撑起这个小小的家，昼夜奔波。\n\n”为了珍视之人奔波，乐在其中。”\n这并非谎言。\n但同时，身体上的疲惫也不是谎言。\n从小到大，她既用肩膀撑起过浸满汗水的工装，也用纤细的手指端过盛满食物的盘子……\n还体会过在柜台前一站就是一整天，直到双腿失去知觉的感觉，直到深夜才能喘息片刻。\n这些疲惫，她每一样都亲身体会过。\n但这只是身体上的疲惫，远远压不垮她心底的满足。\n\n不光是满足……\n还有庆幸。她庆幸自己能以这种方式，参与珍视之人的人生。\n在那之前，她一直是一个人……\n直到那个绿色头发的女孩推开阁楼的门扉，她的生活才有了不同的色彩。\n之后，随着季节推移，色彩也渐渐累积……\n所以，为了这份色彩，她甘愿奉献。\n\n当然，奉献并不是单方面的。\n毕竟奉献这个词，似乎天生带有些疏离感。\n就好像“我要为了你，放弃些什么”一样。\n这份亏欠迟早会悄悄横亘在人与人之间。\n成为一道看不见的距离。\n但花令旅团之间，并不存在这样的距离。\n枫的付出，是不求任何结果的。\n她不会将同伴们的成长、微笑、成就视作她付出后换来的回报。\n那些付出对她而言，就已经是幸福本身了。\n\n所以，哪怕大家没能成为出色的大人。\n但只要因为枫的努力，她们能拥有一方相互依偎的小屋。\n枫就能找到对抗疲惫的力量，继续前进。\n这就是她始终乐观的秘密——\n因珍视之人的幸福，而感到幸福。\n\n黄昏渐渐浸染天空，晚风吹过，阁楼窗台上边的蛛网微微摇晃。\n季节一个接一个逝去，然而有些东西，不会改变。\n泛白的墙砖前，红色的枫叶格外醒目……\n而少女，\n乐在其中。",
+      "literary": "无论是嘈杂的工地，还是忙碌的餐厅，\n抑或人来人往的柜台、微醺的梦中……\n那些与汗水相伴的季节早已远去。\n身后两个小小的身影，已成了了不起的旅人。\n如今的屋檐下，又多了一位新的家人。\n回望这一切，少女如是说道——\n她们的笑容，便是我的幸福。\n为了重要之人而奔波。\n乐在其中。",
+      "description": "Item.214070.2",
+      "characters": [
+        "枫"
+      ],
+      "element": 2,
+      "rarity": 5,
+      "tags": [
+        "元素",
+        "技能",
+        "普攻"
+      ],
+      "cover": "/art/4070/cover.webp",
+      "thumbnail": "/art/4070/thumb.webp",
+      "staticImage": "https://raw.githubusercontent.com/rikumi/nova-rhythm/site-assets/artwork/4070.png",
+      "card": {
+        "mask_size": 712.0,
+        "layers": [
+          {
+            "name": "4070_bg",
+            "path": "/art/4070/4070_bg.webp",
+            "x": -10.565,
+            "y": 104.1103,
+            "width": 923.3243,
+            "height": 653.7208,
+            "native_z": 3500.0,
+            "projection_factor": 0.210878,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_0",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_actor5",
+            "path": "/art/4070/4070_actor5.webp",
+            "x": 322.0055,
+            "y": 53.7992,
+            "width": 218.6272,
+            "height": 500.1473,
+            "native_z": 2500.0,
+            "projection_factor": 0.272263,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_actor4",
+            "path": "/art/4070/4070_actor4.webp",
+            "x": 108.1974,
+            "y": 53.7992,
+            "width": 212.6375,
+            "height": 521.1115,
+            "native_z": 2500.0,
+            "projection_factor": 0.272263,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_actor3",
+            "path": "/art/4070/4070_actor3.webp",
+            "x": -109.2864,
+            "y": 35.966,
+            "width": 208.7713,
+            "height": 526.339,
+            "native_z": 2500.0,
+            "projection_factor": 0.272263,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_actor2",
+            "path": "/art/4070/4070_actor2.webp",
+            "x": -321.8967,
+            "y": 53.7992,
+            "width": 218.6272,
+            "height": 503.1422,
+            "native_z": 2500.0,
+            "projection_factor": 0.272263,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_wall",
+            "path": "/art/4070/4070_wall.webp",
+            "x": 1.4833,
+            "y": -0.4341,
+            "width": 1098.6076,
+            "height": 777.8228,
+            "native_z": 1650.0,
+            "projection_factor": 0.361778,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_actor_shadow2",
+            "path": "/art/4070/4070_actor_shadow2.webp",
+            "x": -27.459,
+            "y": -204.2961,
+            "width": 1063.6275,
+            "height": 373.9315,
+            "native_z": 1650.0,
+            "projection_factor": 0.361778,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_tree_shadow",
+            "path": "/art/4070/4070_tree_shadow.webp",
+            "x": -0.5427,
+            "y": 286.7453,
+            "width": 817.8853,
+            "height": 206.0688,
+            "native_z": 1650.0,
+            "projection_factor": 0.361778,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_actor1",
+            "path": "/art/4070/4070_actor1.webp",
+            "x": -50.9384,
+            "y": -206.7498,
+            "width": 465.308,
+            "height": 599.8549,
+            "native_z": 1000.0,
+            "projection_factor": 0.483286,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_maple",
+            "path": "/art/4070/4070_maple.webp",
+            "x": -7.1132,
+            "y": 81.3375,
+            "width": 1063.7793,
+            "height": 446.582,
+            "native_z": 1300.0,
+            "projection_factor": 0.418425,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_ginkgo_leaves",
+            "path": "/art/4070/4070_ginkgo_leaves.webp",
+            "x": 45.1588,
+            "y": 114.4936,
+            "width": 851.8173,
+            "height": 443.3775,
+            "native_z": 500.0,
+            "projection_factor": 0.651643,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_spark2",
+            "path": "/art/4070/4070_spark2.webp",
+            "x": -0.2101,
+            "y": 60.0981,
+            "width": 751.9962,
+            "height": 619.4723,
+            "native_z": 400.0,
+            "projection_factor": 0.700444,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false,
+            "blend_mode": "additive",
+            "blend_source": "UnityEngine.UI.Extensions.UIAdditiveEffect"
+          },
+          {
+            "name": "4070_spark1",
+            "path": "/art/4070/4070_spark1.webp",
+            "x": -29.8389,
+            "y": -42.0266,
+            "width": 798.2254,
+            "height": 610.3618,
+            "native_z": 400.0,
+            "projection_factor": 0.700444,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_sub2",
+            "path": "/art/4070/4070_sub2.webp",
+            "x": 268.2396,
+            "y": -302.7865,
+            "width": 145.3713,
+            "height": 91.2797,
+            "native_z": -50.0,
+            "projection_factor": 1.056478,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_title",
+            "opacity": 1.0,
+            "is_title": true
+          },
+          {
+            "name": "4070_title",
+            "path": "/art/4070/4070_title.webp",
+            "x": 0.2544,
+            "y": 249.8198,
+            "width": 405.7664,
+            "height": 111.9356,
+            "native_z": -200.0,
+            "projection_factor": 1.271995,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_title",
+            "opacity": 1.0,
+            "is_title": true
+          },
+          {
+            "name": "4070_sub1",
+            "path": "/art/4070/4070_sub1.webp",
+            "x": 2.7993,
+            "y": 316.6558,
+            "width": 382.4951,
+            "height": 28.2169,
+            "native_z": -100.0,
+            "projection_factor": 1.119716,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_title",
+            "opacity": 1.0,
+            "is_title": true
+          }
+        ],
+        "motion": {
+          "rotation_x": 3.0,
+          "rotation_y": -5.0
+        },
+        "camera": {
+          "reference_resolution": [
+            1080.0,
+            1080.0
+          ],
+          "vertical_fov": 60.0,
+          "focal_length": 935.3074360871938,
+          "plane_distance": 100.0,
+          "source_sha256": "7f21bc58b59d9ec0a13e13ab25580e024c6a957815e9ee4cb484ddf7d05b3ab9"
+        }
+      },
+      "activity": {
+        "date": "2026-12-04T12:00:00+08:00",
+        "name": "百花缭乱，甜酿飘香",
+        "id": 10114,
+        "basis": "Gacha.ATypeUpPkg -> GachaPkg.GoodsId (first known banner)"
+      },
+      "music": [
+        {
+          "id": "audio-ada5895cacfae0b2782adcd74c310f2edc8b5f7e4f021c38ea0c676613e37ea9",
+          "title": "核心旋律",
+          "path": "/audio/audio-ada5895cacfae0b2782adcd74c310f2edc8b5f7e4f021c38ea0c676613e37ea9.opus",
+          "sample_rate": 48000,
+          "channels": 2,
+          "number_of_samples": 7282285,
+          "duration_seconds": 151.71427083333333,
+          "loop": {
+            "start": 699428,
+            "end": 7282285
+          }
+        },
+        {
+          "id": "audio-e02d8d33860656d211763b09b3c9debea6ce53329327ecf35b5c6114c234ee00",
+          "title": "凯旋旋律",
+          "path": "/audio/audio-e02d8d33860656d211763b09b3c9debea6ce53329327ecf35b5c6114c234ee00.opus",
+          "sample_rate": 48000,
+          "channels": 2,
+          "number_of_samples": 1316571,
+          "duration_seconds": 27.4285625,
+          "loop": {
+            "start": 0,
+            "end": 1316571
+          }
+        }
+      ],
+      "fullCover": "/art/4070/full.webp"
+    },
+    {
       "id": 214069,
       "code": "4069",
       "name": "紧急救援",
@@ -893,9 +1502,9 @@
       },
       "music": [
         {
-          "id": "audio-73d51d62a343f4c91ec1a73e886e3234af0f3f5587d8c531bdbb4522f312604d",
+          "id": "audio-474b674cc9eceb44d4fea4b9bf9f90dc9bbd6574467a38c01be18c171d3d3f75",
           "title": "核心旋律",
-          "path": "/audio/audio-73d51d62a343f4c91ec1a73e886e3234af0f3f5587d8c531bdbb4522f312604d.opus",
+          "path": "/audio/audio-474b674cc9eceb44d4fea4b9bf9f90dc9bbd6574467a38c01be18c171d3d3f75.opus",
           "sample_rate": 48000,
           "channels": 2,
           "number_of_samples": 9480000,
@@ -1119,9 +1728,9 @@
       },
       "music": [
         {
-          "id": "audio-179468f66157674bbfc5167c4e28567a1b9cd231cd9099ae0678d4b4e58acd39",
+          "id": "audio-6ae5958e05dac320b268dfa48645c604667a24dc03f7ae44dd0da2a638c01816",
           "title": "核心旋律",
-          "path": "/audio/audio-179468f66157674bbfc5167c4e28567a1b9cd231cd9099ae0678d4b4e58acd39.opus",
+          "path": "/audio/audio-6ae5958e05dac320b268dfa48645c604667a24dc03f7ae44dd0da2a638c01816.opus",
           "sample_rate": 48000,
           "channels": 2,
           "number_of_samples": 11258183,
@@ -1132,9 +1741,9 @@
           }
         },
         {
-          "id": "audio-ddea2f51e33642d671ac6254509f5fafb5d2dc3089e5def302492ad442b516c1",
+          "id": "audio-68cfc7588b100c47eed36920362d20be4e899ad9a13f46428aedcf830aa05fd0",
           "title": "凯旋旋律",
-          "path": "/audio/audio-ddea2f51e33642d671ac6254509f5fafb5d2dc3089e5def302492ad442b516c1.opus",
+          "path": "/audio/audio-68cfc7588b100c47eed36920362d20be4e899ad9a13f46428aedcf830aa05fd0.opus",
           "sample_rate": 48000,
           "channels": 2,
           "number_of_samples": 11258183,

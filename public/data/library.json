@@ -2,6 +2,35 @@
   "schema_version": 2,
   "groups": [
     {
+      "id": "activity-10114",
+      "name": "百花缭乱，甜酿飘香",
+      "date": "2026-12-04T12:00:00+08:00",
+      "track_ids": [],
+      "outfit_references": [
+        {
+          "outfit_id": 214071,
+          "name": "欢迎回家",
+          "cover": "/art/4071/thumb.webp",
+          "content_ids": [
+            "audio-fae2643e8bbe7e6a8540e7f5210e300d7a64a780aec3b50ea2b1e4ffc7fc49fd",
+            "audio-a52a6c149284e123839b6ec07d8cb3bb187dbf9d10d867c42611d8167d36c0ca"
+          ],
+          "basis": "first known outfit release in this activity; not shared-music reuse"
+        },
+        {
+          "outfit_id": 214070,
+          "name": "乐在其中",
+          "cover": "/art/4070/thumb.webp",
+          "content_ids": [
+            "audio-ada5895cacfae0b2782adcd74c310f2edc8b5f7e4f021c38ea0c676613e37ea9",
+            "audio-e02d8d33860656d211763b09b3c9debea6ce53329327ecf35b5c6114c234ee00"
+          ],
+          "basis": "first known outfit release in this activity; not shared-music reuse"
+        }
+      ],
+      "description": "限时活动剧情：枫"
+    },
+    {
       "id": "activity-10113",
       "name": "执笔展卷，勾勒未名之境",
       "date": "2026-11-13T12:00:00+08:00",
@@ -52,7 +81,7 @@
         "audio-88eaa4400e38c2d311b18c13916ae1880d586fc355f22b4827c2da00adf1205f",
         "audio-cd2f18a8b55c5a5a84e30e56580bbf4f3ff15078e20037cd99b4ca97c22d50f5",
         "audio-df105457f9b6758df8ce91b1cbbd27b6b718f4a3f16e438a60af29c82e8b7b93",
-        "audio-328a1b1a78e5b57a06f1a28d26edd190e236df8774caa1741432ea525a297151"
+        "audio-96f3b895bcee19e39eee1aa64d2cd14564b5d6eef6b60d1d9bff1136b90c437f"
       ],
       "outfit_references": [
         {
@@ -60,7 +89,7 @@
           "name": "永恒的闪耀",
           "cover": "/art/4067/thumb.webp",
           "content_ids": [
-            "audio-73d51d62a343f4c91ec1a73e886e3234af0f3f5587d8c531bdbb4522f312604d",
+            "audio-474b674cc9eceb44d4fea4b9bf9f90dc9bbd6574467a38c01be18c171d3d3f75",
             "audio-7fe27ad4b46796e65501e104253b1965319eb47ff98983236950076730e977a7"
           ],
           "basis": "first known outfit release in this activity; not shared-music reuse"
@@ -70,8 +99,8 @@
           "name": "指引前路的启明星",
           "cover": "/art/4066/thumb.webp",
           "content_ids": [
-            "audio-179468f66157674bbfc5167c4e28567a1b9cd231cd9099ae0678d4b4e58acd39",
-            "audio-ddea2f51e33642d671ac6254509f5fafb5d2dc3089e5def302492ad442b516c1"
+            "audio-6ae5958e05dac320b268dfa48645c604667a24dc03f7ae44dd0da2a638c01816",
+            "audio-68cfc7588b100c47eed36920362d20be4e899ad9a13f46428aedcf830aa05fd0"
           ],
           "basis": "first known outfit release in this activity; not shared-music reuse"
         }
@@ -959,27 +988,6 @@
       ],
       "aliases": [
         "速度与机擎-大厅"
-      ]
-    },
-    {
-      "id": "audio-328a1b1a78e5b57a06f1a28d26edd190e236df8774caa1741432ea525a297151",
-      "title": "剧情配乐 128 · 特别篇 · 一粒沙的愿望",
-      "path": "/audio/audio-328a1b1a78e5b57a06f1a28d26edd190e236df8774caa1741432ea525a297151.opus",
-      "sample_rate": 48000,
-      "channels": 2,
-      "number_of_samples": 3759999,
-      "duration_seconds": 78.3333125,
-      "loop": {
-        "start": 0,
-        "end": 3759999
-      },
-      "group_id": "activity-20104",
-      "source_title": "m128-特别篇-一粒沙的愿望",
-      "uses": [
-        "剧情配乐 128 · 特别篇 · 一粒沙的愿望"
-      ],
-      "aliases": [
-        "m128-特别篇-一粒沙的愿望"
       ]
     },
     {
@@ -6637,6 +6645,27 @@
       ],
       "aliases": [
         "甜心梦工坊-变体4-cookie_bpm40"
+      ]
+    },
+    {
+      "id": "audio-96f3b895bcee19e39eee1aa64d2cd14564b5d6eef6b60d1d9bff1136b90c437f",
+      "title": "剧情配乐 128 · 特别篇 · 一粒沙的愿望",
+      "path": "/audio/audio-96f3b895bcee19e39eee1aa64d2cd14564b5d6eef6b60d1d9bff1136b90c437f.opus",
+      "sample_rate": 48000,
+      "channels": 2,
+      "number_of_samples": 3759999,
+      "duration_seconds": 78.3333125,
+      "loop": {
+        "start": 0,
+        "end": 3759999
+      },
+      "group_id": "activity-20104",
+      "source_title": "m128-特别篇-一粒沙的愿望",
+      "uses": [
+        "剧情配乐 128 · 特别篇 · 一粒沙的愿望"
+      ],
+      "aliases": [
+        "m128-特别篇-一粒沙的愿望"
       ]
     }
   ]

@@ -13760,6 +13760,508 @@
           "source_sha256": "24024097f76f4f3fb50a3942975a44af193df17d7772ea1092ec7efc7e2a6760"
         }
       }
+    },
+    "4070": {
+      "name": "乐在其中",
+      "source_sha256": "1e469c3f5b6d05eeedd90ad356ac818fcafdb80dbcb33b1033828853a090a62a",
+      "basis": "Original _G prefab and referenced Sprites; exact script_id and old_type_hash schema matching",
+      "card": {
+        "mask_size": 712.0,
+        "layers": [
+          {
+            "name": "4070_bg",
+            "path": "/art/4070/4070_bg.webp",
+            "x": -10.565,
+            "y": 104.1103,
+            "width": 923.3243,
+            "height": 653.7208,
+            "native_z": 3500.0,
+            "projection_factor": 0.210878,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_0",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_actor5",
+            "path": "/art/4070/4070_actor5.webp",
+            "x": 322.0055,
+            "y": 53.7992,
+            "width": 218.6272,
+            "height": 500.1473,
+            "native_z": 2500.0,
+            "projection_factor": 0.272263,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_actor4",
+            "path": "/art/4070/4070_actor4.webp",
+            "x": 108.1974,
+            "y": 53.7992,
+            "width": 212.6375,
+            "height": 521.1115,
+            "native_z": 2500.0,
+            "projection_factor": 0.272263,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_actor3",
+            "path": "/art/4070/4070_actor3.webp",
+            "x": -109.2864,
+            "y": 35.966,
+            "width": 208.7713,
+            "height": 526.339,
+            "native_z": 2500.0,
+            "projection_factor": 0.272263,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_actor2",
+            "path": "/art/4070/4070_actor2.webp",
+            "x": -321.8967,
+            "y": 53.7992,
+            "width": 218.6272,
+            "height": 503.1422,
+            "native_z": 2500.0,
+            "projection_factor": 0.272263,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_wall",
+            "path": "/art/4070/4070_wall.webp",
+            "x": 1.4833,
+            "y": -0.4341,
+            "width": 1098.6076,
+            "height": 777.8228,
+            "native_z": 1650.0,
+            "projection_factor": 0.361778,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_actor_shadow2",
+            "path": "/art/4070/4070_actor_shadow2.webp",
+            "x": -27.459,
+            "y": -204.2961,
+            "width": 1063.6275,
+            "height": 373.9315,
+            "native_z": 1650.0,
+            "projection_factor": 0.361778,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_tree_shadow",
+            "path": "/art/4070/4070_tree_shadow.webp",
+            "x": -0.5427,
+            "y": 286.7453,
+            "width": 817.8853,
+            "height": 206.0688,
+            "native_z": 1650.0,
+            "projection_factor": 0.361778,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_actor1",
+            "path": "/art/4070/4070_actor1.webp",
+            "x": -50.9384,
+            "y": -206.7498,
+            "width": 465.308,
+            "height": 599.8549,
+            "native_z": 1000.0,
+            "projection_factor": 0.483286,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_maple",
+            "path": "/art/4070/4070_maple.webp",
+            "x": -7.1132,
+            "y": 81.3375,
+            "width": 1063.7793,
+            "height": 446.582,
+            "native_z": 1300.0,
+            "projection_factor": 0.418425,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_ginkgo_leaves",
+            "path": "/art/4070/4070_ginkgo_leaves.webp",
+            "x": 45.1588,
+            "y": 114.4936,
+            "width": 851.8173,
+            "height": 443.3775,
+            "native_z": 500.0,
+            "projection_factor": 0.651643,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_spark2",
+            "path": "/art/4070/4070_spark2.webp",
+            "x": -0.2101,
+            "y": 60.0981,
+            "width": 751.9962,
+            "height": 619.4723,
+            "native_z": 400.0,
+            "projection_factor": 0.700444,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false,
+            "blend_mode": "additive",
+            "blend_source": "UnityEngine.UI.Extensions.UIAdditiveEffect"
+          },
+          {
+            "name": "4070_spark1",
+            "path": "/art/4070/4070_spark1.webp",
+            "x": -29.8389,
+            "y": -42.0266,
+            "width": 798.2254,
+            "height": 610.3618,
+            "native_z": 400.0,
+            "projection_factor": 0.700444,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4070_sub2",
+            "path": "/art/4070/4070_sub2.webp",
+            "x": 268.2396,
+            "y": -302.7865,
+            "width": 145.3713,
+            "height": 91.2797,
+            "native_z": -50.0,
+            "projection_factor": 1.056478,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_title",
+            "opacity": 1.0,
+            "is_title": true
+          },
+          {
+            "name": "4070_title",
+            "path": "/art/4070/4070_title.webp",
+            "x": 0.2544,
+            "y": 249.8198,
+            "width": 405.7664,
+            "height": 111.9356,
+            "native_z": -200.0,
+            "projection_factor": 1.271995,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_title",
+            "opacity": 1.0,
+            "is_title": true
+          },
+          {
+            "name": "4070_sub1",
+            "path": "/art/4070/4070_sub1.webp",
+            "x": 2.7993,
+            "y": 316.6558,
+            "width": 382.4951,
+            "height": 28.2169,
+            "native_z": -100.0,
+            "projection_factor": 1.119716,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_title",
+            "opacity": 1.0,
+            "is_title": true
+          }
+        ],
+        "motion": {
+          "rotation_x": 3.0,
+          "rotation_y": -5.0
+        },
+        "camera": {
+          "reference_resolution": [
+            1080.0,
+            1080.0
+          ],
+          "vertical_fov": 60.0,
+          "focal_length": 935.3074360871938,
+          "plane_distance": 100.0,
+          "source_sha256": "7f21bc58b59d9ec0a13e13ab25580e024c6a957815e9ee4cb484ddf7d05b3ab9"
+        }
+      }
+    },
+    "4071": {
+      "name": "欢迎回家",
+      "source_sha256": "cc13b9e07e3773b9527c78b169622e0a78d277c0113a52d3b7d859ca59f263ae",
+      "basis": "Original _G prefab and referenced Sprites; exact script_id and old_type_hash schema matching",
+      "card": {
+        "mask_size": 712.0,
+        "layers": [
+          {
+            "name": "4071_bg",
+            "path": "/art/4071/4071_bg.webp",
+            "x": 43.736,
+            "y": 6.5161,
+            "width": 1387.8724,
+            "height": 958.2284,
+            "native_z": 3500.0,
+            "projection_factor": 0.210878,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_0",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4071_actor2",
+            "path": "/art/4071/4071_actor2.webp",
+            "x": 73.53,
+            "y": -110.6083,
+            "width": 385.1663,
+            "height": 534.7993,
+            "native_z": 1900.0,
+            "projection_factor": 0.329879,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4071_light",
+            "path": "/art/4071/4071_light.webp",
+            "x": 2.345,
+            "y": 359.0676,
+            "width": 1194.2231,
+            "height": 800.8137,
+            "native_z": 700.0,
+            "projection_factor": 0.571946,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 0.686274528503418,
+            "is_title": false,
+            "blend_mode": "additive",
+            "blend_source": "UnityEngine.UI.Extensions.UIAdditiveEffect"
+          },
+          {
+            "name": "4071_bucket",
+            "path": "/art/4071/4071_bucket.webp",
+            "x": 367.1854,
+            "y": -102.1209,
+            "width": 211.4378,
+            "height": 151.4352,
+            "native_z": 2600.0,
+            "projection_factor": 0.264562,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4071_actor1",
+            "path": "/art/4071/4071_actor1.webp",
+            "x": -113.0406,
+            "y": -108.9327,
+            "width": 728.7957,
+            "height": 608.5159,
+            "native_z": 1000.0,
+            "projection_factor": 0.483286,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4071_plaid",
+            "path": "/art/4071/4071_plaid.webp",
+            "x": -273.6899,
+            "y": 269.389,
+            "width": 276.4268,
+            "height": 325.6909,
+            "native_z": 500.0,
+            "projection_factor": 0.651643,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_1",
+            "opacity": 1.0,
+            "is_title": false
+          },
+          {
+            "name": "4071_deco",
+            "path": "/art/4071/4071_deco.webp",
+            "x": 291.5878,
+            "y": -302.0469,
+            "width": 100.5767,
+            "height": 91.7023,
+            "native_z": -50.0,
+            "projection_factor": 1.056478,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_title",
+            "opacity": 1.0,
+            "is_title": true
+          },
+          {
+            "name": "4071_title",
+            "path": "/art/4071/4071_title.webp",
+            "x": 114.6068,
+            "y": 237.0999,
+            "width": 394.5729,
+            "height": 193.0889,
+            "native_z": -200.0,
+            "projection_factor": 1.271995,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_title",
+            "opacity": 1.0,
+            "is_title": true
+          },
+          {
+            "name": "4071_sub",
+            "path": "/art/4071/4071_sub.webp",
+            "x": 51.283,
+            "y": 302.4354,
+            "width": 270.7474,
+            "height": 98.9829,
+            "native_z": -100.0,
+            "projection_factor": 1.119716,
+            "pivot": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "rotation": 0.0,
+            "branch": "layer_title",
+            "opacity": 1.0,
+            "is_title": true
+          }
+        ],
+        "motion": {
+          "rotation_x": 5.0,
+          "rotation_y": -10.0
+        },
+        "camera": {
+          "reference_resolution": [
+            1080.0,
+            1080.0
+          ],
+          "vertical_fov": 60.0,
+          "focal_length": 935.3074360871938,
+          "plane_distance": 100.0,
+          "source_sha256": "7f21bc58b59d9ec0a13e13ab25580e024c6a957815e9ee4cb484ddf7d05b3ab9"
+        }
+      }
     }
   },
   "textures": [
@@ -14814,6 +15316,106 @@
     {
       "path": "public/art/4012/4012_ground_native-mesh.webp",
       "sha256": "0f798bde56748277e3442649aaaf2464fe5182fd758c4840cfc8b152cb7901eb"
+    },
+    {
+      "path": "public/art/4070/4070_bg.webp",
+      "sha256": "e8bdbb151dd9396d46298757957ab993e906de504f642f899a29fa5ae8538156"
+    },
+    {
+      "path": "public/art/4070/4070_actor5.webp",
+      "sha256": "8b6bdfb4919208c9cddbac6f06f8fcd61144e3028612ee6b2ce8800aaf10a24b"
+    },
+    {
+      "path": "public/art/4070/4070_actor4.webp",
+      "sha256": "8f228ac248f592eb7f2c64cdbc8f45eeb263c2e26bbf7240236186dbf7a9e27e"
+    },
+    {
+      "path": "public/art/4070/4070_actor3.webp",
+      "sha256": "d8f10f20cb54742c4883853a3ead2624683b96e86e4047bb0c794e163b0fd310"
+    },
+    {
+      "path": "public/art/4070/4070_actor2.webp",
+      "sha256": "d97a035d07faa8ecc2c814afd90b54b41bfb3c000dc95d0eb87f05d2df381962"
+    },
+    {
+      "path": "public/art/4070/4070_wall.webp",
+      "sha256": "fc180a3bbbe78ebebfb19c5893c7343090c9420fe579c04e4318f2d982a4e1c4"
+    },
+    {
+      "path": "public/art/4070/4070_actor_shadow2.webp",
+      "sha256": "0b774004fb179329df7ad4b6f14831f2f6c487bfbd0ab6f7bcf0a2a84f07f43b"
+    },
+    {
+      "path": "public/art/4070/4070_tree_shadow.webp",
+      "sha256": "d78033a3103d16da3eb2cf20a44b5bde3727a9921ad32b4dfcbf14a98e0708f3"
+    },
+    {
+      "path": "public/art/4070/4070_actor1.webp",
+      "sha256": "5ae84aa0d0883158f2fcdd51d4218d3b1b5c68f4ceab5cd571ffd658dc236402"
+    },
+    {
+      "path": "public/art/4070/4070_maple.webp",
+      "sha256": "b10cb4e0e78f325e34557f373f91034573e100843e3308137fa02ebf66973fb3"
+    },
+    {
+      "path": "public/art/4070/4070_ginkgo_leaves.webp",
+      "sha256": "373e17369e3b7a0b27321f29f1e3ff41934676d53f3674ae1f41d1280555191a"
+    },
+    {
+      "path": "public/art/4070/4070_spark2.webp",
+      "sha256": "680dae654f34a2bcec260b3e5184f509a26d94a2c4812dc84d5d9aa5cd6cad2c"
+    },
+    {
+      "path": "public/art/4070/4070_spark1.webp",
+      "sha256": "cc8e1c1efe0164f006621dd4fa82ec5120563e6ae3ae77474c9aa53b5a5ab517"
+    },
+    {
+      "path": "public/art/4070/4070_sub2.webp",
+      "sha256": "61d22cd4e5ffafadca7356a02f155ec2fa5331c0fa4224ebfb06f4b4707960b0"
+    },
+    {
+      "path": "public/art/4070/4070_title.webp",
+      "sha256": "1f32c15218ecba3f44ae7cef019f11ad0bc487d667f6dfbde1f8279b6ea72b52"
+    },
+    {
+      "path": "public/art/4070/4070_sub1.webp",
+      "sha256": "062d53bcaa817c60490daab93293f065b2759c3b60ee2bd19fc7271079c8fd0c"
+    },
+    {
+      "path": "public/art/4071/4071_bg.webp",
+      "sha256": "9938fd4c93c56f756a3f2e4fe33a73dca902caec27451db2d6ef8699fed1a55d"
+    },
+    {
+      "path": "public/art/4071/4071_actor2.webp",
+      "sha256": "397dbdcab11aa54d69fd4e4210ed08b20a4d4bfd69ea12d206bf0e43597a9ed6"
+    },
+    {
+      "path": "public/art/4071/4071_light.webp",
+      "sha256": "ebd5cea6cc22aa00920ce650bd14bda58cfbf86b388b822354424e89bd187bb7"
+    },
+    {
+      "path": "public/art/4071/4071_bucket.webp",
+      "sha256": "f90e9e2c1f0dd2ebf2012d4ee2f530833f982200a85efb91f0cee24e36e1cae5"
+    },
+    {
+      "path": "public/art/4071/4071_actor1.webp",
+      "sha256": "b1865f38f70111f0469b024a75cb37a322c7f8d28e4877a1154e1727fee8592f"
+    },
+    {
+      "path": "public/art/4071/4071_plaid.webp",
+      "sha256": "18311edf6da1464dd106e5c7605a68462920b4c0e5420917ef7f8ed2c90513ca"
+    },
+    {
+      "path": "public/art/4071/4071_deco.webp",
+      "sha256": "b6c56f50ee46f741a5c8fc37b3c00d217ddbfd32270e8d5caba2ec2fcb406ba9"
+    },
+    {
+      "path": "public/art/4071/4071_title.webp",
+      "sha256": "e1ceba5ce7ad93504704c1250cbc84a40ff5ab346327f40479d4869308f581fc"
+    },
+    {
+      "path": "public/art/4071/4071_sub.webp",
+      "sha256": "625d5217c04f12e9e4e0b4ca1eca7148b7ef606ce4e29ebd2c51e7f7d264a8f4"
     }
   ],
   "audit": {
@@ -15241,9 +15843,17 @@
       "1001": {
         "source_sha256": "387986d589ec8b4adf10b6ca7f6ebd2d6cacc666741b410a5c17c9600f997cb6",
         "layer_count": 0
+      },
+      "4070": {
+        "source_sha256": "1e469c3f5b6d05eeedd90ad356ac818fcafdb80dbcb33b1033828853a090a62a",
+        "layer_count": 16
+      },
+      "4071": {
+        "source_sha256": "cc13b9e07e3773b9527c78b169622e0a78d277c0113a52d3b7d859ca59f263ae",
+        "layer_count": 9
       }
     },
     "unreadable_components": [],
-    "native_count": 63
+    "native_count": 65
   }
 }

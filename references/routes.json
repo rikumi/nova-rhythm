@@ -34455,6 +34455,136 @@
       ],
       "recipe_file": "txtp/version/version-01e75f4a35ad-r3.txtp",
       "recipe_sha256": "c0fba893d5fca02be293a44c2adabf02b59fce15a7686d8be15ff2b2daba76a9"
+    },
+    {
+      "id": "supplemental-fee2b73c4276",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=440766949)(1640212992=650896291) {d}.txtp",
+      "sha256": "c2bee40b55c3cca39dbf8e8188f5989b4ce1227b32fa3ab58d062d97a0651974",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 440766949
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 650896291
+        }
+      ],
+      "wem_ids": [
+        "191820588"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        100000.0
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser -gd in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-fee2b73c4276.txtp",
+      "recipe_sha256": "603438f5e4f14d7f3ebf6fe173fc14ce54d44e50f705220a7d4ff1f982e1efbf"
+    },
+    {
+      "id": "supplemental-bdfb3700a8cf",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=440766949)(1640212992=650896290) {d}.txtp",
+      "sha256": "9ba3c463ff1f164111c66af844a3a28df811a67df6d9fa53ceb75385f92317cb",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 440766949
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 650896290
+        }
+      ],
+      "wem_ids": [
+        "1057454524",
+        "379441973"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        39142.833333333336,
+        290714.25
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser -gd in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-bdfb3700a8cf.txtp",
+      "recipe_sha256": "b5ca1b7d33be76e59dbe49dc6b6d3e774cfb07a8e1801523d59e36c981b81cec"
+    },
+    {
+      "id": "supplemental-438982aedda5",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=2634951104)(1640212992=650896291).txtp",
+      "sha256": "ceda8417a5efc0f3d1c6c3b9b393f9fcdeaaef5e9f6fc676d9f8c62b30fb3670",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 2634951104
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 650896291
+        }
+      ],
+      "wem_ids": [
+        "191820588"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        100000.0
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser -gd in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-438982aedda5.txtp",
+      "recipe_sha256": "3e51528edca3d1e104eb830ef919d1231af8d4d49875ad80afcfaa4ec509f5bf"
+    },
+    {
+      "id": "supplemental-138504e1eb1e",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=2634951104)(1640212992=650896290).txtp",
+      "sha256": "2ddc4f8be4f562f0aa4e4c207120f58cef464994835d02fe2068946be751ed5e",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 2634951104
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 650896290
+        }
+      ],
+      "wem_ids": [
+        "379441973"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        290714.25
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser -gd in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-138504e1eb1e.txtp",
+      "recipe_sha256": "b4069214d0e9af9964cee745bbd0c8cb578575d448c7060b731714c9d3f61ef3"
     }
   ]
 }
