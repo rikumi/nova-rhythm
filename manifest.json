@@ -530,6 +530,16 @@
       "path": "artwork/4069.png",
       "sha256": "49da6993baec71ff37b7179663f3201d3495356bdca4258629266d5e5124b1ff",
       "bytes": 4065626
+    },
+    "4070.png": {
+      "path": "artwork/4070.png",
+      "sha256": "fc22069ae8b2698e0f30e2af7b7292ef6300462a2e5984ec03217c7b01baa25b",
+      "bytes": 3659712
+    },
+    "4071.png": {
+      "path": "artwork/4071.png",
+      "sha256": "24a1078cce997f36cf6b5150714f41bb1a87388f922966c908fa9d27f4baf016",
+      "bytes": 4269825
     }
   }
 }
