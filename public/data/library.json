@@ -2,6 +2,40 @@
   "schema_version": 2,
   "groups": [
     {
+      "id": "activity-20105",
+      "name": "雪夜对决 · 梦幻舞台的嫌疑人X",
+      "date": "2026-12-22T12:00:00+08:00",
+      "track_ids": [
+        "audio-97f81cfe800618a06421faf1a9f645e5ea0012f3975cf4b337b407b80faca8e3",
+        "audio-41b76f145ad8f2b96961fc5968f620a706603a0c98e1174fb592c1526f565a28",
+        "audio-08aa906b226cbdb5998a8d523dc27ea632c1124c4a29d518549e822dc18fd216",
+        "audio-30678c4870010572e179a70d53fefa64575edf3cc1ada79a5009f466ef7bfb02"
+      ],
+      "outfit_references": [
+        {
+          "outfit_id": 214073,
+          "name": "谢幕时刻",
+          "cover": "/art/4073/thumb.webp",
+          "content_ids": [
+            "audio-2fc592e40a489263e23db2f2a95a94d59fdb07afa70a89ec3f51625b03c98ca4",
+            "audio-9be9617298c84b31629aecc38c090f8e891774457325c6212d02a68400c1cf2b"
+          ],
+          "basis": "first known outfit release in this activity; not shared-music reuse"
+        },
+        {
+          "outfit_id": 214072,
+          "name": "掌间星芒",
+          "cover": "/art/4072/thumb.webp",
+          "content_ids": [
+            "audio-d8530a07cc0716d36901f4c6456b42b5c85d61894847e81cbf9a4e880d998677",
+            "audio-96d049359620cb6c2121a38bfd9f1a2153d59c67db5318ddb2764aa7fe4b56df"
+          ],
+          "basis": "first known outfit release in this activity; not shared-music reuse"
+        }
+      ],
+      "description": "限时活动剧情：小禾（圣夜）"
+    },
+    {
       "id": "activity-10114",
       "name": "百花缭乱，甜酿飘香",
       "date": "2026-12-04T12:00:00+08:00",
@@ -80,7 +114,7 @@
         "audio-b011eee66b31b83229cb463a04d451df24e63462e414d43667e6b3e8a1061597",
         "audio-88eaa4400e38c2d311b18c13916ae1880d586fc355f22b4827c2da00adf1205f",
         "audio-cd2f18a8b55c5a5a84e30e56580bbf4f3ff15078e20037cd99b4ca97c22d50f5",
-        "audio-df105457f9b6758df8ce91b1cbbd27b6b718f4a3f16e438a60af29c82e8b7b93",
+        "audio-e16e013a0ecc212f3c4c48d93cb03985e82c7b9d82329a9af5b285ebdcb212ad",
         "audio-96f3b895bcee19e39eee1aa64d2cd14564b5d6eef6b60d1d9bff1136b90c437f"
       ],
       "outfit_references": [
@@ -256,7 +290,9 @@
         "audio-aa81f2c41828e84b9159f8098685b1464da204af088ba4bb6b6b4bcb317120dd",
         "audio-8b079c853ebaf858377b7a7a1a86821da2e6880b8446bb759013e31572b4bb26",
         "audio-9d66ee3de7e3cbc919c816178ffab3ef70c7ff16bc90904776085cc9dded0b1d",
-        "audio-d405cc543ea930f2528ee47d13356ae9564c1a1f2e639e877e5a76ecd585d698"
+        "audio-d405cc543ea930f2528ee47d13356ae9564c1a1f2e639e877e5a76ecd585d698",
+        "audio-9d3c0337fb0a8a329f5f5811203dc1bb6e432fa703419301fd3642553cf5b831",
+        "audio-a95d067dfab23cd2c7e3fb3c214bb9519b1568a77981c1c7c0a12c06dad19a51"
       ],
       "outfit_references": []
     },
@@ -933,7 +969,8 @@
         "audio-7c4b1c0966f304b6688f4de4e9691cce5db6457c2496ac8aae62db927c4b1d27",
         "audio-6fb4c5d1bea36790f23254c239fad63071cf1bc16072a62d7f2eb5c37c08494a",
         "audio-9d047279ef45c7e69c01e2b70e91a5d43366da98a335f6fd6406ab8a5e728388",
-        "audio-eecb960d3ed4a30303902aad764a27948771d09b94e6be835844ef5a9f955e7a"
+        "audio-eecb960d3ed4a30303902aad764a27948771d09b94e6be835844ef5a9f955e7a",
+        "audio-14555264509b8b78dba106b69a2bc2ee2d95262711031923780c8786b6712ef0"
       ],
       "outfit_references": []
     },
@@ -988,27 +1025,6 @@
       ],
       "aliases": [
         "速度与机擎-大厅"
-      ]
-    },
-    {
-      "id": "audio-df105457f9b6758df8ce91b1cbbd27b6b718f4a3f16e438a60af29c82e8b7b93",
-      "title": "剧情配乐 132 · 特别篇 · 高塔之下",
-      "path": "/audio/audio-df105457f9b6758df8ce91b1cbbd27b6b718f4a3f16e438a60af29c82e8b7b93.opus",
-      "sample_rate": 48000,
-      "channels": 2,
-      "number_of_samples": 3720000,
-      "duration_seconds": 77.5,
-      "loop": {
-        "start": 0,
-        "end": 3720000
-      },
-      "group_id": "activity-20104",
-      "source_title": "m132-特别篇-高塔之下",
-      "uses": [
-        "剧情配乐 132 · 特别篇 · 高塔之下"
-      ],
-      "aliases": [
-        "m132-特别篇-高塔之下"
       ]
     },
     {
@@ -6666,6 +6682,177 @@
       ],
       "aliases": [
         "m128-特别篇-一粒沙的愿望"
+      ]
+    },
+    {
+      "id": "audio-e16e013a0ecc212f3c4c48d93cb03985e82c7b9d82329a9af5b285ebdcb212ad",
+      "title": "剧情配乐 132 · 特别篇 · 高塔之下",
+      "path": "/audio/audio-e16e013a0ecc212f3c4c48d93cb03985e82c7b9d82329a9af5b285ebdcb212ad.opus",
+      "sample_rate": 48000,
+      "channels": 2,
+      "number_of_samples": 3199999,
+      "duration_seconds": 66.66664583333333,
+      "loop": {
+        "start": 639999,
+        "end": 3199999
+      },
+      "group_id": "activity-20104",
+      "source_title": "m132-特别篇-高塔之下",
+      "uses": [
+        "剧情配乐 132 · 特别篇 · 高塔之下"
+      ],
+      "aliases": [
+        "m132-特别篇-高塔之下"
+      ]
+    },
+    {
+      "id": "audio-97f81cfe800618a06421faf1a9f645e5ea0012f3975cf4b337b407b80faca8e3",
+      "title": "剧情配乐 175 · 雪夜对决 · 梦幻舞台的嫌疑人X · 缺席的偶像",
+      "path": "/audio/audio-97f81cfe800618a06421faf1a9f645e5ea0012f3975cf4b337b407b80faca8e3.opus",
+      "sample_rate": 44100,
+      "channels": 2,
+      "number_of_samples": 2932915,
+      "duration_seconds": 66.50600907029478,
+      "loop": {
+        "start": 0,
+        "end": 2932915
+      },
+      "group_id": "activity-20105",
+      "source_title": "m175-雪夜对决 · 梦幻舞台的嫌疑人X-缺席的偶像",
+      "uses": [
+        "剧情配乐 175 · 雪夜对决 · 梦幻舞台的嫌疑人X · 缺席的偶像"
+      ],
+      "aliases": [
+        "m175-雪夜对决 · 梦幻舞台的嫌疑人X-缺席的偶像"
+      ]
+    },
+    {
+      "id": "audio-41b76f145ad8f2b96961fc5968f620a706603a0c98e1174fb592c1526f565a28",
+      "title": "剧情配乐 174 · 雪夜对决 · 梦幻舞台的嫌疑人X · 欢迎来到星塔剧场",
+      "path": "/audio/audio-41b76f145ad8f2b96961fc5968f620a706603a0c98e1174fb592c1526f565a28.opus",
+      "sample_rate": 44100,
+      "channels": 2,
+      "number_of_samples": 3313251,
+      "duration_seconds": 75.1304081632653,
+      "loop": {
+        "start": 0,
+        "end": 3313251
+      },
+      "group_id": "activity-20105",
+      "source_title": "m174-雪夜对决 · 梦幻舞台的嫌疑人X-欢迎来到星塔剧场",
+      "uses": [
+        "剧情配乐 174 · 雪夜对决 · 梦幻舞台的嫌疑人X · 欢迎来到星塔剧场"
+      ],
+      "aliases": [
+        "m174-雪夜对决 · 梦幻舞台的嫌疑人X-欢迎来到星塔剧场"
+      ]
+    },
+    {
+      "id": "audio-08aa906b226cbdb5998a8d523dc27ea632c1124c4a29d518549e822dc18fd216",
+      "title": "剧情配乐 176 · 雪夜对决 · 梦幻舞台的嫌疑人X · 真相只有一个",
+      "path": "/audio/audio-08aa906b226cbdb5998a8d523dc27ea632c1124c4a29d518549e822dc18fd216.opus",
+      "sample_rate": 48000,
+      "channels": 2,
+      "number_of_samples": 3686400,
+      "duration_seconds": 76.8,
+      "loop": {
+        "start": 0,
+        "end": 3686400
+      },
+      "group_id": "activity-20105",
+      "source_title": "m176-雪夜对决 · 梦幻舞台的嫌疑人X-真相只有一个",
+      "uses": [
+        "剧情配乐 176 · 雪夜对决 · 梦幻舞台的嫌疑人X · 真相只有一个"
+      ],
+      "aliases": [
+        "m176-雪夜对决 · 梦幻舞台的嫌疑人X-真相只有一个"
+      ]
+    },
+    {
+      "id": "audio-30678c4870010572e179a70d53fefa64575edf3cc1ada79a5009f466ef7bfb02",
+      "title": "飘香饼干屋",
+      "path": "/audio/audio-30678c4870010572e179a70d53fefa64575edf3cc1ada79a5009f466ef7bfb02.opus",
+      "sample_rate": 48000,
+      "channels": 2,
+      "number_of_samples": 3014578,
+      "duration_seconds": 62.80370833333333,
+      "loop": {
+        "start": 430653,
+        "end": 3014578
+      },
+      "group_id": "activity-20105",
+      "source_title": "飘香饼干屋",
+      "uses": [
+        "飘香饼干屋"
+      ],
+      "aliases": [
+        "bakeCookie",
+        "飘香饼干屋"
+      ]
+    },
+    {
+      "id": "audio-14555264509b8b78dba106b69a2bc2ee2d95262711031923780c8786b6712ef0",
+      "title": "剧情配乐 177 · 首次出现待考",
+      "path": "/audio/audio-14555264509b8b78dba106b69a2bc2ee2d95262711031923780c8786b6712ef0.opus",
+      "sample_rate": 44100,
+      "channels": 2,
+      "number_of_samples": 3611999,
+      "duration_seconds": 81.90473922902494,
+      "loop": {
+        "start": 0,
+        "end": 3611999
+      },
+      "group_id": "story-undated",
+      "source_title": "m177-首次出现待考",
+      "uses": [
+        "剧情配乐 177 · 首次出现待考"
+      ],
+      "aliases": [
+        "m177-首次出现待考"
+      ]
+    },
+    {
+      "id": "audio-9d3c0337fb0a8a329f5f5811203dc1bb6e432fa703419301fd3642553cf5b831",
+      "title": "尖兵陷阵 · 主段",
+      "path": "/audio/audio-9d3c0337fb0a8a329f5f5811203dc1bb6e432fa703419301fd3642553cf5b831.opus",
+      "sample_rate": 48000,
+      "channels": 2,
+      "number_of_samples": 8974884,
+      "duration_seconds": 186.97675,
+      "loop": {
+        "start": 0,
+        "end": 8974884
+      },
+      "group_id": "mode-尖兵陷阵",
+      "source_title": "自走棋-主段",
+      "uses": [
+        "尖兵陷阵 · 主段"
+      ],
+      "aliases": [
+        "自走棋",
+        "zizou"
+      ]
+    },
+    {
+      "id": "audio-a95d067dfab23cd2c7e3fb3c214bb9519b1568a77981c1c7c0a12c06dad19a51",
+      "title": "尖兵陷阵 · 准备",
+      "path": "/audio/audio-a95d067dfab23cd2c7e3fb3c214bb9519b1568a77981c1c7c0a12c06dad19a51.opus",
+      "sample_rate": 48000,
+      "channels": 2,
+      "number_of_samples": 8974884,
+      "duration_seconds": 186.97675,
+      "loop": {
+        "start": 0,
+        "end": 8974884
+      },
+      "group_id": "mode-尖兵陷阵",
+      "source_title": "自走棋-准备",
+      "uses": [
+        "尖兵陷阵·准备"
+      ],
+      "aliases": [
+        "自走棋-准备",
+        "zizouPre"
       ]
     }
   ]

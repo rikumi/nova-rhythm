@@ -34585,6 +34585,754 @@
       "provenance": "Missing state route reconstructed from current version BNK using wwiser -gd in project directory",
       "recipe_file": "txtp/regenerated_version/supplemental-138504e1eb1e.txtp",
       "recipe_sha256": "b4069214d0e9af9964cee745bbd0c8cb578575d448c7060b731714c9d3f61ef3"
+    },
+    {
+      "id": "supplemental-ecb33dbb42eb",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=440766949)(1640212992=667673878) {d}.txtp",
+      "sha256": "e152f2e36d8a7ef9a0b78d1fc28d1ca0713d537241118b3c2ba8cb1cd50a9903",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 440766949
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 667673878
+        }
+      ],
+      "wem_ids": [
+        "211857763"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        97040.22916666666
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-ecb33dbb42eb.txtp",
+      "recipe_sha256": "d7c60f8936b25a50c7d8b3ba458ccbb861ffaa24def5f02bbb35b8dfead64917"
+    },
+    {
+      "id": "supplemental-f4abefb1ff97",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=440766949)(1640212992=600563436) {d}.txtp",
+      "sha256": "6a0ced7bbfac34a751e3dd39791227f99708576ccdba80a6ba20649d41a7aa8f",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 440766949
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 600563436
+        }
+      ],
+      "wem_ids": [
+        "1040506085"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        120374.98866213151
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-f4abefb1ff97.txtp",
+      "recipe_sha256": "25c5bbeb223c7230c537de0c140830298134de772a7017309fe725b220cbc244"
+    },
+    {
+      "id": "supplemental-dc056dfa7cbc",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=440766949)(1640212992=650896289) {d}.txtp",
+      "sha256": "f803ea47d51f6593e7c7cbff5248f51a7867723379c35a26120516293d9a2849",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 440766949
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 650896289
+        }
+      ],
+      "wem_ids": [
+        "407716971"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        132173.91666666666
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-dc056dfa7cbc.txtp",
+      "recipe_sha256": "065d6d7984bb7bd0b64384334aef6b0b4a97dfbf9972bda5da30afa8dd2347e8"
+    },
+    {
+      "id": "supplemental-e11feaade9b0",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=440766949)(1640212992=650896288) {d}.txtp",
+      "sha256": "ec960d76ecec753ed4539a00df33ce273a2a7bb60f1a422a3bbf0d0fb9c56013",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 440766949
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 650896288
+        }
+      ],
+      "wem_ids": [
+        "31262335"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        161920.0
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-e11feaade9b0.txtp",
+      "recipe_sha256": "523fdd26e0faf4322a0ad087398d52ea88467cfea4caca864b49a17fb364d608"
+    },
+    {
+      "id": "supplemental-fc39e2c6d9e8",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=2634951104)(1640212992=583785842).txtp",
+      "sha256": "8cd6b31b18de3784a03963a4ea695cf130b5325a1e31be0213abe5e0693cf032",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 2634951104
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 583785842
+        }
+      ],
+      "wem_ids": [
+        "366433945"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        12000.0
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-fc39e2c6d9e8.txtp",
+      "recipe_sha256": "5815e848edc9db65ed2dd2f2c0b5d176512628b01299ff46fd2e95cdaaac680d"
+    },
+    {
+      "id": "supplemental-2b7ce12284c1",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=2634951104)(1640212992=583785843).txtp",
+      "sha256": "3eeaf88916ff4602bc9ba032e4b67ffb3c6fa0a174a1d67f8d983bc05741cff4",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 2634951104
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 583785843
+        }
+      ],
+      "wem_ids": [
+        "875542326",
+        "754989750"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        14325.395833333334,
+        22043.645833333332
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-2b7ce12284c1.txtp",
+      "recipe_sha256": "2a7e832ccc624fbaa0053ae41cf334cd6ce932dc9ce3d94a72243689ac9517bf"
+    },
+    {
+      "id": "supplemental-48ff1d1e97b2",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=2634951104)(1640212992=600563436).txtp",
+      "sha256": "e9e0e1e54612d5f575d9829eca56a567a64c2c4b0a25fb0318a00cf4094e827b",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 2634951104
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 600563436
+        }
+      ],
+      "wem_ids": [
+        "810417967",
+        "308305838"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        1500.0,
+        48000.0
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-48ff1d1e97b2.txtp",
+      "recipe_sha256": "4e31dabaafe62fd9872db61f63c335cc30009e9dfba59a8e57e551c7d583e12f"
+    },
+    {
+      "id": "supplemental-f0d1a053d1c9",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=2634951104)(1640212992=667673872).txtp",
+      "sha256": "9217a8e829368530b432b8ccc0400c1e6353ae5eb57bdc48aaf300083ab515f0",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 2634951104
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 667673872
+        }
+      ],
+      "wem_ids": [
+        "288513747"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        106909.10416666667
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-f0d1a053d1c9.txtp",
+      "recipe_sha256": "528d1231e613c38a9d5c716ce3d0a638a8e6de1f88652b64c52a3e47e8528e5a"
+    },
+    {
+      "id": "supplemental-b4bf18ec6aff",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=2634951104)(1640212992=650896288).txtp",
+      "sha256": "9cd51eb16501b2b6b9f5b99b17a0c4054e071ac62e497e9815571dc68dec483b",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 2634951104
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 650896288
+        }
+      ],
+      "wem_ids": [
+        "31262335"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        161920.0
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-b4bf18ec6aff.txtp",
+      "recipe_sha256": "6e3a7cf15ed75a8bc5bbf8e70cad587f16ea4166aa6cf78b85e99a832c820ec3"
+    },
+    {
+      "id": "supplemental-f4a17add29d8",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=2634951104)(1640212992=667673873).txtp",
+      "sha256": "67864815945c7a284ff1735d936b6083777613a8a1a758ed313787feb141000e",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 2634951104
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 667673873
+        }
+      ],
+      "wem_ids": [
+        "264385176"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        135272.72916666666
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-f4a17add29d8.txtp",
+      "recipe_sha256": "b8e0751e13eb818994aca576abf43c8856101e51c923d3f0c5348fc4d450b492"
+    },
+    {
+      "id": "supplemental-b5614945feb4",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=2634951104)(1640212992=650896289).txtp",
+      "sha256": "02c69742347a5a2231242c0ecc60994f3c1be7294d5ac89b183ed5b015d47a21",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 2634951104
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 650896289
+        }
+      ],
+      "wem_ids": [
+        "407716971"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        132173.91666666666
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-b5614945feb4.txtp",
+      "recipe_sha256": "8421a2d05679f38f822806e48e52e7a507a3bc05f72909b0355c157f5c9c435b"
+    },
+    {
+      "id": "supplemental-2e6f4b8e6489",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=2634951104)(1640212992=667673878).txtp",
+      "sha256": "2045b5fe93d7f6e7a90b23d1c2280412f2c65185a35583e01bc61890196dd901",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 2634951104
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 667673878
+        }
+      ],
+      "wem_ids": [
+        "211857763"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        97040.22916666666
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-2e6f4b8e6489.txtp",
+      "recipe_sha256": "3867b3431b30f4ec324e0d910e05cf2b79e3cf433f48402a8be71c75e9f8e598"
+    },
+    {
+      "id": "supplemental-3fbffa32bd77",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=440766949)(1640212992=583785843).txtp",
+      "sha256": "2f06e2048952cdb1c8d57b23c8c94a313287beae3f2990a87bbf8eb34d71d5f2",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 440766949
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 583785843
+        }
+      ],
+      "wem_ids": [
+        "10862320"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        98660.70833333333
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-3fbffa32bd77.txtp",
+      "recipe_sha256": "dc3b312920f3a20af13f42671dcbb13eb4edcd14646286e75340115d509d7e56"
+    },
+    {
+      "id": "supplemental-fdf7f3473910",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=440766949)(1640212992=583785842).txtp",
+      "sha256": "fae56f6b21b423de429281704aa19a0e93efdf94789b21b13d0e5108da5947ad",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 440766949
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 583785842
+        }
+      ],
+      "wem_ids": [
+        "34333803",
+        "807510036",
+        "721915",
+        "889494541"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        13500.0,
+        12000.0,
+        48000.0,
+        48000.0
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-fdf7f3473910.txtp",
+      "recipe_sha256": "864811a470b96b4f688ba43745bdc3570e96197a694d2a97a127e294963b4fca"
+    },
+    {
+      "id": "supplemental-2683a0ed1ca6",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=440766949)(1640212992=667673872).txtp",
+      "sha256": "89ea4700f293b12e5af7cdf07df3ea1fcf0772d128efed96aeed39c5bf246d9d",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 440766949
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 667673872
+        }
+      ],
+      "wem_ids": [
+        "288513747"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        106909.10416666667
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-2683a0ed1ca6.txtp",
+      "recipe_sha256": "f76ccd1817822914690583fb37f6b3fbde712330c2ea09fc95fa8a6e5a0c9318"
+    },
+    {
+      "id": "supplemental-3d046c52e9aa",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_Outfit (2212414290=440766949)(1640212992=667673873).txtp",
+      "sha256": "6ec6f453e81fe9ccbc65066aa1215bc5c752614831a4ed4487af21c7fddd4bcf",
+      "bank": "Music_Outfit",
+      "category": "outfit",
+      "gamesyncs": [
+        {
+          "group_id": 2212414290,
+          "value_id": 440766949
+        },
+        {
+          "group_id": 1640212992,
+          "value_id": 667673873
+        }
+      ],
+      "wem_ids": [
+        "264385176"
+      ],
+      "event_ids": [
+        "2563788888"
+      ],
+      "duration_ms": [
+        135272.72916666666
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-3d046c52e9aa.txtp",
+      "recipe_sha256": "35b14053bcc3d7ab0b05e14197b01acbc2685ebe84fd7f6e7654dee886769a7b"
+    },
+    {
+      "id": "supplemental-3ba1cf1dfbd6",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_AVG-1469-event (813696624=3807241155).txtp",
+      "sha256": "425bfd59c8765b005339d6bd1093cce98f3e0598dd0e426a855e063f713efb37",
+      "bank": "Music_AVG",
+      "category": "story",
+      "gamesyncs": [
+        {
+          "group_id": 813696624,
+          "value_id": 3807241155
+        }
+      ],
+      "wem_ids": [
+        "837400644"
+      ],
+      "event_ids": [
+        "177695513"
+      ],
+      "duration_ms": [
+        67951.81405895691
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-3ba1cf1dfbd6.txtp",
+      "recipe_sha256": "d82a245b1543c20dc2bea3e89b7ffe96e07e6b3e9b6ae1e9109158aa36f9c593"
+    },
+    {
+      "id": "supplemental-e0bfa2b58a62",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_AVG-1469-event (813696624=3807241154).txtp",
+      "sha256": "c677540c700ff05dc97531f81315d85d0412728d5b260d191ee1c6a2534cfba1",
+      "bank": "Music_AVG",
+      "category": "story",
+      "gamesyncs": [
+        {
+          "group_id": 813696624,
+          "value_id": 3807241154
+        }
+      ],
+      "wem_ids": [
+        "437704872"
+      ],
+      "event_ids": [
+        "177695513"
+      ],
+      "duration_ms": [
+        78206.30385487528
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-e0bfa2b58a62.txtp",
+      "recipe_sha256": "d58adf577adb717a4af69e5d1c2c7a08575b8eca86b78e0bafcb3eb24b30d604"
+    },
+    {
+      "id": "supplemental-0dd7658b3620",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_AVG-1469-event (813696624=3807241152).txtp",
+      "sha256": "33a19d526609882d2692fe8de03e0cab3b8eb017d0d7e9a29eb929222f755093",
+      "bank": "Music_AVG",
+      "category": "story",
+      "gamesyncs": [
+        {
+          "group_id": 813696624,
+          "value_id": 3807241152
+        }
+      ],
+      "wem_ids": [
+        "539338113"
+      ],
+      "event_ids": [
+        "177695513"
+      ],
+      "duration_ms": [
+        78720.0
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-0dd7658b3620.txtp",
+      "recipe_sha256": "d1f3c1141cff91d731fdfdcd8c780c990c4149c0efdaff72f9ea2a8341665e52"
+    },
+    {
+      "id": "supplemental-3ec6af262026",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_System-0474-event (3859886410=1651345624).txtp",
+      "sha256": "f5a86fbcbdb50d5d4e9e6fdb0f4350c7329007842c2fa9c61ff8127b2ba39144",
+      "bank": "Music_System",
+      "category": "system",
+      "gamesyncs": [
+        {
+          "group_id": 3859886410,
+          "value_id": 1651345624
+        }
+      ],
+      "wem_ids": [
+        "Music_System#s11"
+      ],
+      "event_ids": [
+        "3991942870"
+      ],
+      "duration_ms": [
+        65046.729166666664
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-3ec6af262026.txtp",
+      "recipe_sha256": "5af1bf16e77158c96bd9a9bd22d1922b5d924f065b7514e8dfdb824bf5a6b9a4"
+    },
+    {
+      "id": "supplemental-5eb210fc12e7",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_AVG-1469-event (813696624=3807241153).txtp",
+      "sha256": "38eecf9d436bd57c2e66531f1c2f432ad31a535f352010c5f8088d52fc90e3b1",
+      "bank": "Music_AVG",
+      "category": "story",
+      "gamesyncs": [
+        {
+          "group_id": 813696624,
+          "value_id": 3807241153
+        }
+      ],
+      "wem_ids": [
+        "750847847"
+      ],
+      "event_ids": [
+        "177695513"
+      ],
+      "duration_ms": [
+        81904.7619047619
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-5eb210fc12e7.txtp",
+      "recipe_sha256": "399bb0e78d42bc53ecacc51d9bb9ab5abfd057346266dae37af0722f05afdcff"
+    },
+    {
+      "id": "supplemental-c60634da6b30",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_System-0474-event (3859886410=2500914384).txtp",
+      "sha256": "13e7034bea5272c652b80e6ec6b2860f5a46e7f7f97d032897179baa847dc825",
+      "bank": "Music_System",
+      "category": "system",
+      "gamesyncs": [
+        {
+          "group_id": 3859886410,
+          "value_id": 2500914384
+        }
+      ],
+      "wem_ids": [
+        "394056262"
+      ],
+      "event_ids": [
+        "3991942870"
+      ],
+      "duration_ms": [
+        186976.75
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-c60634da6b30.txtp",
+      "recipe_sha256": "45ebcb760fd05ced4165982eec2f3b38105866734e7f1433360afe192a937c61"
+    },
+    {
+      "id": "supplemental-932d39e5e7fa",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_System-0474-event (3859886410=1968567827).txtp",
+      "sha256": "6ddfce4c541ad05c96b67b5c2849e4bc03d21768defb931b17c751aace83ddb7",
+      "bank": "Music_System",
+      "category": "system",
+      "gamesyncs": [
+        {
+          "group_id": 3859886410,
+          "value_id": 1968567827
+        }
+      ],
+      "wem_ids": [
+        "394056262",
+        "982913637"
+      ],
+      "event_ids": [
+        "3991942870"
+      ],
+      "duration_ms": [
+        186976.75,
+        186976.75
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-932d39e5e7fa.txtp",
+      "recipe_sha256": "be486e2d2c1d25b04fbc92a2fbe4525aae18d12235f2153da402549db95fb6ea"
+    },
+    {
+      "id": "supplemental-82e2bb17ac3e",
+      "status": "inventoried",
+      "source": "regenerated_version",
+      "filename": "Music_AVG-1469-event (813696624=3874351728).txtp",
+      "sha256": "7d5f0e535301c83b83c8e129dc31ae723e6de2b3a3bdedc4e68cce1ed249c9ef",
+      "bank": "Music_AVG",
+      "category": "story",
+      "gamesyncs": [
+        {
+          "group_id": 813696624,
+          "value_id": 3874351728
+        }
+      ],
+      "wem_ids": [
+        "391828197"
+      ],
+      "event_ids": [
+        "177695513"
+      ],
+      "duration_ms": [
+        66666.66666666667
+      ],
+      "random": false,
+      "provenance": "Missing state route reconstructed from current version BNK using wwiser in project directory",
+      "recipe_file": "txtp/regenerated_version/supplemental-82e2bb17ac3e.txtp",
+      "recipe_sha256": "7382578589fd2e10900cc716505b5bcd2c675950b64e40d8a7c4d83cde2ff36f"
     }
   ]
 }

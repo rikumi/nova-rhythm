@@ -2,6 +2,60 @@
   "schema_version": 1,
   "groups": [
     {
+      "id": "activity-20105",
+      "name": "雪夜对决 · 梦幻舞台的嫌疑人X",
+      "date": "2026-12-22T12:00:00+08:00",
+      "description": "限时活动剧情：小禾（圣夜）",
+      "outfit_references": [
+        {
+          "outfit_id": 214073,
+          "name": "谢幕时刻",
+          "cover": "/art/4073/thumb.webp",
+          "content_ids": [
+            "audio-2fc592e40a489263e23db2f2a95a94d59fdb07afa70a89ec3f51625b03c98ca4",
+            "audio-9be9617298c84b31629aecc38c090f8e891774457325c6212d02a68400c1cf2b"
+          ],
+          "basis": "first known outfit release in this activity; not shared-music reuse"
+        },
+        {
+          "outfit_id": 214072,
+          "name": "掌间星芒",
+          "cover": "/art/4072/thumb.webp",
+          "content_ids": [
+            "audio-d8530a07cc0716d36901f4c6456b42b5c85d61894847e81cbf9a4e880d998677",
+            "audio-96d049359620cb6c2121a38bfd9f1a2153d59c67db5318ddb2764aa7fe4b56df"
+          ],
+          "basis": "first known outfit release in this activity; not shared-music reuse"
+        }
+      ],
+      "tracks": [
+        {
+          "id": "audio-97f81cfe800618a06421faf1a9f645e5ea0012f3975cf4b337b407b80faca8e3",
+          "name": "雪夜对决 · 梦幻舞台的嫌疑人X · 缺席的偶像",
+          "file": "/audio/audio-97f81cfe800618a06421faf1a9f645e5ea0012f3975cf4b337b407b80faca8e3.opus",
+          "description": ""
+        },
+        {
+          "id": "audio-41b76f145ad8f2b96961fc5968f620a706603a0c98e1174fb592c1526f565a28",
+          "name": "雪夜对决 · 梦幻舞台的嫌疑人X · 欢迎来到星塔剧场",
+          "file": "/audio/audio-41b76f145ad8f2b96961fc5968f620a706603a0c98e1174fb592c1526f565a28.opus",
+          "description": ""
+        },
+        {
+          "id": "audio-08aa906b226cbdb5998a8d523dc27ea632c1124c4a29d518549e822dc18fd216",
+          "name": "雪夜对决 · 梦幻舞台的嫌疑人X · 真相只有一个",
+          "file": "/audio/audio-08aa906b226cbdb5998a8d523dc27ea632c1124c4a29d518549e822dc18fd216.opus",
+          "description": ""
+        },
+        {
+          "id": "audio-30678c4870010572e179a70d53fefa64575edf3cc1ada79a5009f466ef7bfb02",
+          "name": "飘香饼干屋",
+          "file": "/audio/audio-30678c4870010572e179a70d53fefa64575edf3cc1ada79a5009f466ef7bfb02.opus",
+          "description": ""
+        }
+      ]
+    },
+    {
       "id": "activity-10114",
       "name": "百花缭乱，甜酿飘香",
       "date": "2026-12-04T12:00:00+08:00",
@@ -94,9 +148,9 @@
           "description": ""
         },
         {
-          "id": "audio-df105457f9b6758df8ce91b1cbbd27b6b718f4a3f16e438a60af29c82e8b7b93",
+          "id": "audio-e16e013a0ecc212f3c4c48d93cb03985e82c7b9d82329a9af5b285ebdcb212ad",
           "name": "特别篇 · 高塔之下",
-          "file": "/audio/audio-df105457f9b6758df8ce91b1cbbd27b6b718f4a3f16e438a60af29c82e8b7b93.opus",
+          "file": "/audio/audio-e16e013a0ecc212f3c4c48d93cb03985e82c7b9d82329a9af5b285ebdcb212ad.opus",
           "description": ""
         },
         {
@@ -1836,6 +1890,18 @@
           "name": "尖兵陷阵 · 氛围音乐",
           "file": "/audio/audio-9d66ee3de7e3cbc919c816178ffab3ef70c7ff16bc90904776085cc9dded0b1d.opus",
           "description": ""
+        },
+        {
+          "id": "audio-9d3c0337fb0a8a329f5f5811203dc1bb6e432fa703419301fd3642553cf5b831",
+          "name": "尖兵陷阵 · 主段",
+          "file": "/audio/audio-9d3c0337fb0a8a329f5f5811203dc1bb6e432fa703419301fd3642553cf5b831.opus",
+          "description": ""
+        },
+        {
+          "id": "audio-a95d067dfab23cd2c7e3fb3c214bb9519b1568a77981c1c7c0a12c06dad19a51",
+          "name": "尖兵陷阵 · 准备",
+          "file": "/audio/audio-a95d067dfab23cd2c7e3fb3c214bb9519b1568a77981c1c7c0a12c06dad19a51.opus",
+          "description": ""
         }
       ]
     },
@@ -2107,6 +2173,12 @@
           "id": "audio-6fb4c5d1bea36790f23254c239fad63071cf1bc16072a62d7f2eb5c37c08494a",
           "name": "未使用曲 · m82 · 第2音轨",
           "file": "/audio/audio-6fb4c5d1bea36790f23254c239fad63071cf1bc16072a62d7f2eb5c37c08494a.opus",
+          "description": ""
+        },
+        {
+          "id": "audio-14555264509b8b78dba106b69a2bc2ee2d95262711031923780c8786b6712ef0",
+          "name": "未使用曲 · m177",
+          "file": "/audio/audio-14555264509b8b78dba106b69a2bc2ee2d95262711031923780c8786b6712ef0.opus",
           "description": ""
         }
       ]
