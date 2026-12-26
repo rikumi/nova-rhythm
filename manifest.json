@@ -253,8 +253,8 @@
     },
     "4008.png": {
       "path": "artwork/4008.png",
-      "sha256": "76d9892f8a488c9262edf4666aa7bab1964b4b3fa7321c7267f2956412758323",
-      "bytes": 4762682
+      "sha256": "a7bf5ba91f20b9833da1eaee3f4b76a5c9bed730756f9b2c0253bf55fc347a87",
+      "bytes": 4404812
     },
     "4009.png": {
       "path": "artwork/4009.png",
@@ -288,8 +288,8 @@
     },
     "4015.png": {
       "path": "artwork/4015.png",
-      "sha256": "7f5d75240a7c0b3f787a9591f9a72030b3650d6cf0723ebd83bf48ef09e23e47",
-      "bytes": 4324501
+      "sha256": "7cf9cf6f67e4d46c7bce7ea900a72444b943f0c8533349e604b7ebae6a242cec",
+      "bytes": 4309755
     },
     "4016.png": {
       "path": "artwork/4016.png",
@@ -388,8 +388,8 @@
     },
     "4035.png": {
       "path": "artwork/4035.png",
-      "sha256": "f2b205144d3e27653017dd70248149b07bebdd2953145462eace2e16cfe734ad",
-      "bytes": 3919352
+      "sha256": "11c3ec920f15e93312ebec60f9e2b340debbb97becd419675648db43ad737e49",
+      "bytes": 4421439
     },
     "4036.png": {
       "path": "artwork/4036.png",
@@ -518,8 +518,8 @@
     },
     "4061.png": {
       "path": "artwork/4061.png",
-      "sha256": "34f4b5e635228e50c261f9ccea2f8d57fa806a7124b8a554b8b587ef37e136a8",
-      "bytes": 3606950
+      "sha256": "812ee8fa5508f112118934207a2e3b840dce57d0e27a5ed899dfec3069a84ac4",
+      "bytes": 3601982
     },
     "4062.png": {
       "path": "artwork/4062.png",
