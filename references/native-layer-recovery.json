@@ -1661,7 +1661,7 @@
     },
     "4015": {
       "name": "鹿鸣",
-      "source_sha256": "38871ba4f05ecc559b1caf4c9db55ac7ca4fe9605d5cfb9d254d620d5cf7b160",
+      "source_sha256": "da1ba1b860302cece15514d022e4b903a2dd09512d160f60bd3b4233ce1e7559",
       "basis": "Original _G prefab and referenced Sprites; exact script_id and old_type_hash schema matching",
       "card": {
         "mask_size": 712.0,
@@ -3355,7 +3355,7 @@
     },
     "4008": {
       "name": "飞越青空",
-      "source_sha256": "89d82dc230a90bda63bfe88b4762113f83e4fb4b1d18a7ccaa71698bf32bb0c2",
+      "source_sha256": "211a1c1d3c54cfd29c6c5ffd28b0a034198c1fdb3b2e5322fb92fbcd2d0f75f5",
       "basis": "Original _G prefab and referenced Sprites; exact script_id and old_type_hash schema matching",
       "card": {
         "mask_size": 712.0,
@@ -7139,7 +7139,7 @@
     },
     "4061": {
       "name": "睡前童话",
-      "source_sha256": "f91525b19bb92e988cf380a624f35b81e8a4c224401f1bd6df93aced1ccee2e3",
+      "source_sha256": "fd922f932b8cb7fe6a0622c20bab0d800a6fb49d9347044f98a5f8946c12abd6",
       "basis": "Original _G prefab and referenced Sprites; exact script_id and old_type_hash schema matching",
       "card": {
         "mask_size": 712.0,
@@ -14821,7 +14821,7 @@
     },
     "4035": {
       "name": "海猎时刻",
-      "source_sha256": "f59491e398c3553233e6d78dd43375efd9fdfd9d2d812bc6bea93e4bec158e1c",
+      "source_sha256": "8b39cd6fce128e68e88c422f7b6bca2498237e6b7c1b860880b1ba3fd7b1511e",
       "basis": "Original _G prefab and referenced Sprites; exact script_id and old_type_hash schema matching",
       "card": {
         "mask_size": 712.0,
@@ -16715,7 +16715,7 @@
     },
     {
       "path": "public/art/4015/4015_role.webp",
-      "sha256": "eeb3a77230bb7efa149b38042b0f83697ac8205ae7be885b28f874102c11420c"
+      "sha256": "76ac5fc29d5cd831a8b2192a325fa7236cf5ae24474d75fc5441fbb0bdbec925"
     },
     {
       "path": "public/art/4015/4015_deer1.webp",
@@ -17015,7 +17015,7 @@
     },
     {
       "path": "public/art/4008/07.webp",
-      "sha256": "2e66d405c88ae6800599fe7f227f83d1fb7003df9e2a61e1f33fd5fd66a9fcb0"
+      "sha256": "3cc4e81e2ad08a8c334c321c5336af0cb80c3c8133b6d1627e2d0731988f05e3"
     },
     {
       "path": "public/art/4008/08.webp",
@@ -17956,6 +17956,10 @@
     {
       "path": "public/art/4073/4073_sub.webp",
       "sha256": "aa72e9f986b59dc55d2f527061f9fc0092b7c6688655df9c57da59138ae3d6a4"
+    },
+    {
+      "path": "public/art/4061/4061_actor.webp",
+      "sha256": "1edb5a9054758b7ba692830ac2b78364437d7fad3ee1a03887639b94450b032e"
     }
   ],
   "audit": {
@@ -17981,7 +17985,7 @@
         "layer_count": 29
       },
       "4061": {
-        "source_sha256": "f91525b19bb92e988cf380a624f35b81e8a4c224401f1bd6df93aced1ccee2e3",
+        "source_sha256": "fd922f932b8cb7fe6a0622c20bab0d800a6fb49d9347044f98a5f8946c12abd6",
         "layer_count": 13
       },
       "4060": {
@@ -18049,7 +18053,7 @@
         "layer_count": 10
       },
       "4008": {
-        "source_sha256": "89d82dc230a90bda63bfe88b4762113f83e4fb4b1d18a7ccaa71698bf32bb0c2",
+        "source_sha256": "211a1c1d3c54cfd29c6c5ffd28b0a034198c1fdb3b2e5322fb92fbcd2d0f75f5",
         "layer_count": 13
       },
       "4007": {
@@ -18105,7 +18109,7 @@
         "layer_count": 9
       },
       "4015": {
-        "source_sha256": "38871ba4f05ecc559b1caf4c9db55ac7ca4fe9605d5cfb9d254d620d5cf7b160",
+        "source_sha256": "da1ba1b860302cece15514d022e4b903a2dd09512d160f60bd3b4233ce1e7559",
         "layer_count": 8
       },
       "4036": {
@@ -18401,7 +18405,7 @@
         "layer_count": 17
       },
       "4035": {
-        "source_sha256": "f59491e398c3553233e6d78dd43375efd9fdfd9d2d812bc6bea93e4bec158e1c",
+        "source_sha256": "8b39cd6fce128e68e88c422f7b6bca2498237e6b7c1b860880b1ba3fd7b1511e",
         "layer_count": 15
       },
       "4063": {
