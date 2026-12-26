@@ -30,7 +30,7 @@ import './mobilePlayback.css';
 import './canvasCard.css';
 import './pwa';
 
-const ELEMENTS = ['无', '水', '火', '风', '地', '光', '暗', '无'];
+const ELEMENTS = ['无', '水', '火', '地', '风', '光', '暗', '无'];
 const time = (value: number) => `${Math.floor(value / 60)}:${Math.floor(value % 60).toString().padStart(2, '0')}`;
 const melodyTime = (value: number) => { const seconds = Math.floor(value); return seconds >= 60 ? `${Math.floor(seconds / 60)} 分钟 ${seconds % 60} 秒` : `${seconds} 秒`; };
 function readStorage<T,>(key: string, fallback: T): T { try { return JSON.parse(localStorage.getItem(key) || 'null') ?? fallback; } catch { return fallback; } }

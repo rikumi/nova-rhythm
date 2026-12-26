@@ -112,7 +112,7 @@ def prepare(item):
     base = min(base_rows, key=lambda r: r.get('lvl', 1)) if base_rows else {}
     attr_names = {'Atk': '基础攻击', 'Hp': '生命', 'Def': '防御', 'NORMALDMG': '普攻伤害',
                   'SKILLDMG': '技能伤害', 'ULTRADMG': '终结技伤害', 'WEE': '水系伤害',
-                  'FEE': '火系伤害', 'SEE': '风系伤害', 'AEE': '地系伤害', 'LEE': '光系伤害',
+                  'FEE': '火系伤害', 'SEE': '地系伤害', 'AEE': '风系伤害', 'LEE': '光系伤害',
                   'DEE': '暗系伤害', 'CritRate': '暴击率', 'CritPower': '暴击伤害'}
     attributes = [{'name': name, 'value': str(base[key]) if key in ['Atk', 'Hp', 'Def'] else f'{base[key] / 100:g}%'}
                   for key, name in attr_names.items() if base.get(key)]
