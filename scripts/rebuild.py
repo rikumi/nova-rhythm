@@ -355,7 +355,8 @@ def extract_new_art(outfits, game, work, output):
         code = outfit['code']
         if code in baseline_codes:
             continue
-        candidates = [game/f'Persistent_Store/AssetBundles/disc_{code}.unity3d',
+        candidates = [game/f'Patch_Store/AssetBundles/disc_{code}.unity3d',
+                      game/f'Persistent_Store/AssetBundles/disc_{code}.unity3d',
                       game/f'xtlr_Data/StreamingAssets/InstallResource/disc_{code}.unity3d']
         bundle = next((p for p in candidates if p.exists()), None)
         try:

@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,re,concurrent.futures
 import UnityPy
-from pipeline_paths import ROOT;from pipeline_paths import GAME as G;A=G/'xtlr_Data/StreamingAssets/InstallResource';V=G/'Persistent_Store/AssetBundles'
+from pipeline_paths import ROOT;from pipeline_paths import GAME as G;A=G/'xtlr_Data/StreamingAssets/InstallResource';V=G/'Persistent_Store/AssetBundles';P=G/'Patch_Store/AssetBundles'
 e=UnityPy.load(str(V/'ui_disc.unity3d'));gos={o.path_id:o.read_typetree()['m_Name'] for o in e.objects if o.type.name=='GameObject'};wanted={};names=['imgPhonograph','----Bg----','imgDiscFrame','imgOn1','imgOff1','imgTitle','imgBg','Image (1)']
 transforms={o.path_id:o.read_typetree() for o in e.objects if o.type.name in ['RectTransform','Transform']}
 bygo={d['m_GameObject']['m_PathID']:tid for tid,d in transforms.items()}
@@ -16,7 +16,7 @@ for o in e.objects:
  if (go in names or any(n in ancestors(d.get('m_GameObject',{}).get('m_PathID')) for n in ['rtSideBBg','rtSideABg','UIParticleNote'])) and d.get('m_Sprite',{}).get('m_PathID'):
   pid=d['m_Sprite']['m_PathID'];wanted.setdefault(pid,[]).append(go)
 (ROOT/'data/ui_wanted_sprites.json').write_text(json.dumps({str(k):v for k,v in wanted.items()},ensure_ascii=False,indent=2),encoding='utf8')
-files={p.name:p for p in A.glob('*.unity3d') if p.name.startswith(('image-','icon-','ui_common','ui_disc','ui_big_sprites'))};files.update({p.name:p for p in V.glob('*.unity3d') if p.name.startswith(('image-','icon-','ui_common','ui_disc','ui_big_sprites'))})
+files={p.name:p for p in A.glob('*.unity3d') if p.name.startswith(('image-','icon-','ui_common','ui_disc','ui_big_sprites'))};files.update({p.name:p for p in V.glob('*.unity3d') if p.name.startswith(('image-','icon-','ui_common','ui_disc','ui_big_sprites'))});files.update({p.name:p for p in P.glob('*.unity3d') if p.name.startswith(('image-','icon-','ui_common','ui_disc','ui_big_sprites'))})
 out=ROOT/'public/ui';out.mkdir(parents=True,exist_ok=True)
 def scan(p):
  rows=[]

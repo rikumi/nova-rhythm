@@ -21,9 +21,10 @@ def camera_for_bundle(bundle):
     directory = Path(bundle).resolve().parent
     candidates = [directory/'ui_disc.unity3d']
     for parent in directory.parents:
-        if parent.name in ('Persistent_Store', 'xtlr_Data'):
+        if parent.name in ('Patch_Store', 'Persistent_Store', 'xtlr_Data'):
             game = parent.parent
-            candidates = [game/'Persistent_Store/AssetBundles/ui_disc.unity3d',
+            candidates = [game/'Patch_Store/AssetBundles/ui_disc.unity3d',
+                          game/'Persistent_Store/AssetBundles/ui_disc.unity3d',
                           game/'xtlr_Data/StreamingAssets/InstallResource/ui_disc.unity3d']
             break
     source = next((path for path in candidates if path.is_file()), None)

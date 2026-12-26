@@ -3,7 +3,7 @@ from pathlib import Path
 import json,re,concurrent.futures,hashlib
 import UnityPy
 from pipeline_paths import ROOT;from pipeline_paths import GAME
-INSTALL=GAME/'xtlr_Data/StreamingAssets/InstallResource';VERSION=GAME/'Persistent_Store/AssetBundles'
+INSTALL=GAME/'xtlr_Data/StreamingAssets/InstallResource';VERSION=GAME/'Persistent_Store/AssetBundles';PATCH=GAME/'Patch_Store/AssetBundles'
 def extract(job):
  did,p=job;folder=ROOT/'assets/outfit'/did;folder.mkdir(parents=True,exist_ok=True)
  result={'extraction_version':2,'disc_code':did,'source_bundle':str(p),'source_sha256':hashlib.file_digest(p.open('rb'),'sha256').hexdigest(),'images':[],'prefabs':[],'errors':[]}
@@ -34,7 +34,8 @@ def extract(job):
 def main():
  ip=json.loads((ROOT/'data/upstream/tables/CN/bin/DiscIP.json').read_text(encoding='utf8'));ids={v['VoFile'].split('_')[-1] for v in ip.values()};jobs=[];missing=[]
  for did in sorted(ids):
-  name='disc_'+did+'.unity3d';p=VERSION/name
+  name='disc_'+did+'.unity3d';p=PATCH/name
+  if not p.exists():p=VERSION/name
   if not p.exists():p=INSTALL/name
   if not p.exists():missing.append(did);continue
   jobs.append((did,p))

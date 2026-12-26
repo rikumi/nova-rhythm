@@ -14,6 +14,7 @@ TARGET_CAB = 'CAB-ff6839bdaa0a08f6894d50a977c8fe86'
 def main():
     files = {p.name: p for p in INSTALL.glob('*.unity3d')}
     files.update({p.name: p for p in VERSION.glob('*.unity3d')})
+    files.update({p.name: p for p in (GAME / 'Patch_Store/AssetBundles').glob('*.unity3d')})
     candidates = sorted(files.values(), key=lambda p: (not p.name.startswith(('icon-', 'ui_common', 'image-', 'ui_big_sprites')), p.stat().st_size))
     for index, p in enumerate(candidates):
         env = UnityPy.load(str(p))

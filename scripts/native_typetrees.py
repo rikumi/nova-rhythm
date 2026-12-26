@@ -50,10 +50,11 @@ def component_reader(bundle, environment):
         directories = [directory]
         # Version bundles may strip schemas that are still present in install bundles.
         for parent in directory.parents:
-            if parent.name in ('Persistent_Store', 'xtlr_Data'):
+            if parent.name in ('Patch_Store', 'Persistent_Store', 'xtlr_Data'):
                 game = parent.parent
                 directories += [game/'xtlr_Data/StreamingAssets/InstallResource',
-                                game/'Persistent_Store/AssetBundles']
+                                game/'Persistent_Store/AssetBundles',
+                                game/'Patch_Store/AssetBundles']
                 break
         candidates = []
         for folder in dict.fromkeys(directories):

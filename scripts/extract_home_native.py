@@ -66,7 +66,7 @@ for category, button in [('story', 'btnMainline'), ('system', 'btnRecruit')]:
 
 wanted = {l['sprite_id'] for icon in icons.values() for l in icon['layers']}
 sprites = {}; files = {}
-for directory in [GAME/'xtlr_Data/StreamingAssets/InstallResource', VERSION]:
+for directory in [GAME/'xtlr_Data/StreamingAssets/InstallResource', VERSION, GAME/'Patch_Store/AssetBundles']:
     for p in directory.glob('*.unity3d'):
         if p.name.startswith(('icon-', 'image-', 'ui_common', 'ui_mainview', 'ui_big_sprites')):
             files[p.name] = p
